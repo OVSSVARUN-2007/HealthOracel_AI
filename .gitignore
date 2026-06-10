@@ -47,3 +47,6 @@ dataset/*_cache.csv
 *.sln
 *.sw?
 .gemini/
+
+# Secrets & Environment Local Configs
+.env
